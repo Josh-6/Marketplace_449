@@ -63,14 +63,15 @@ nav ul li a:hover {
 /* The dropdown box */
 .dropdown-menu {
     position: absolute;
-    top: 90%;           /* directly below the menu item */
+    top: 110%;           /* directly below the menu item */
     left: 0;
     width: 7vw;        /* full viewport width */
-    background: yellow; /* change to niceer color later */
+    background: yellow; /* change to nicer color later */
     z-index: 999;
     display: none;       
     padding: 10px 0;
     box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    border-radius: 8px;
 }
 
 /* Show dropdown on hover */
